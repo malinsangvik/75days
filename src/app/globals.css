@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 345 30% 99%; /* #FDF9FA */
+  --foreground: 345 10% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 345 10% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 345 10% 10%;
+  --primary: 342 63% 73%; /* #E88FA9 */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 342 20% 95%;
+  --secondary-foreground: 342 63% 73%;
+  --muted: 342 10% 96%;
+  --muted-foreground: 342 10% 45%;
+  --accent: 342 43% 62%; /* #C47990 */
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 342 20% 90%;
+  --input: 342 20% 90%;
+  --ring: 342 63% 73%;
+  --radius: 0.75rem; /* 12px */
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.bottom-nav-active {
+  @apply text-primary;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

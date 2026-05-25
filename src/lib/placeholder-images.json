@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "avatar-1",
+      "description": "Pink avatar icon",
+      "imageUrl": "https://picsum.photos/seed/pink1/200/200",
+      "imageHint": "avatar pink"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Rose avatar icon",
+      "imageUrl": "https://picsum.photos/seed/rose2/200/200",
+      "imageHint": "avatar woman"
+    },
+    {
+      "id": "post-1",
+      "description": "Yoga morning workout",
+      "imageUrl": "https://picsum.photos/seed/yoga1/1080/1920",
+      "imageHint": "yoga healthy"
+    },
+    {
+      "id": "post-2",
+      "description": "Healthy breakfast",
+      "imageUrl": "https://picsum.photos/seed/food1/1080/1920",
+      "imageHint": "healthy breakfast"
+    }
+  ]
+}
